@@ -1,0 +1,8 @@
+# Folder ini digunakan untuk menyimpan bukti komplain (gambar/PDF).
+# File yang di-upload oleh pelanggan akan tersimpan di sini.
+# Format nama file: {id_komplain}_{timestamp}.{ext}
+#
+# ⚠️  JANGAN hapus file .gitkeep ini agar folder tetap ada di Git.
+# ⚠️  Tambahkan baris berikut ke .gitignore jika belum ada:
+#      uploads/*
+#      !uploads/.gitkeep
